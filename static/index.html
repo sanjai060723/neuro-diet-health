@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0284c7" />
+  <title>Neuro Diet - Health</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header + 2-Tab Navigation -->
+    <header class="topbar">
+      <div class="brand">
+        <img src="/static/icon.svg" alt="Neuro Diet Logo" />
+        <div>
+          <h1 data-i18n="appTitle">Neuro Diet - Health</h1>
+          <p data-i18n="appSubtitle">Smart AI Diet, Digital Screen-Balance & Doctor Safety Platform</p>
+        </div>
+      </div>
+
+      <nav class="nav-switch no-print" aria-label="Main Tabs">
+        <button type="button" id="navHomeBtn" class="nav-tab active" data-i18n="navHome">🏠 Home (Overview)</button>
+        <button type="button" id="navPlannerBtn" class="nav-tab" data-i18n="navPlanner">🩺 Diet & Health Planner</button>
+      </nav>
+
+      <div class="header-actions no-print">
+        <div class="lang-pill">
+          <span data-i18n="uiLangLabel">App</span>
+          <select id="uiLanguage" aria-label="UI Language">
+            <option value="en">English</option>
+            <option value="ta">தமிழ்</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+        </div>
+
+        <div class="lang-pill">
+          <span data-i18n="outLangLabel">Report</span>
+          <select id="outputLanguage" aria-label="Output Language">
+            <option value="en">English</option>
+            <option value="ta">தமிழ்</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+        </div>
+
+        <label class="lang-pill" style="cursor:pointer">
+          <input type="checkbox" id="syncLanguages" checked style="width:auto" />
+          <span data-i18n="syncLangLabel">Same</span>
+        </label>
+      </div>
+    </header>
+
+    <!-- ========================================================= -->
+    <!-- TAB 1: HOME PAGE (A-Z PROJECT OVERVIEW)                   -->
+    <!-- ========================================================= -->
+    <section id="homeTabView">
+      <div class="hero-banner">
+        <div>
+          <h2 data-i18n="heroTitle">Personalized 1-Month Nutrition, Lifestyle & Wellness Guidance</h2>
+          <p data-i18n="heroDesc">
+            Understand your daily habits, balance activity and screen time, and build a practical 4-week meal timetable tailored to your routine—with clear health guidance on every run.
+          </p>
+          <button type="button" id="heroStartBtn" class="btn-hero" data-i18n="heroCta">Open Diet & Health Planner →</button>
+        </div>
+        <div class="hero-mosaic">
+          <div class="mosaic-tile">
+            <strong data-i18n="mosaic1Title">📅 4-Week Plan</strong>
+            <span data-i18n="mosaic1Sub">Rotating 7-day meal timetable</span>
+          </div>
+          <div class="mosaic-tile">
+            <strong data-i18n="mosaic2Title">🩺 Doctor Triage</strong>
+            <span data-i18n="mosaic2Sub">Safety check on every run</span>
+          </div>
+          <div class="mosaic-tile">
+            <strong data-i18n="mosaic3Title">🌐 3 Languages</strong>
+            <span data-i18n="mosaic3Sub">English, Tamil & Hindi</span>
+          </div>
+          <div class="mosaic-tile">
+            <strong data-i18n="mosaic4Title">📄 PNG & PDF</strong>
+            <span data-i18n="mosaic4Sub">Instant timetable & report export</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-heading" data-i18n="howItWorksTitle">How This Project Works</h3>
+      <div class="flow-grid">
+        <div class="flow-card">
+          <span class="flow-num">01</span>
+          <h3 data-i18n="flow1Title">1. Body, Hobby & Screen Intake</h3>
+          <p data-i18n="flow1Desc">Enter Age, Gender, Weight, Height, Hobby, Water, Steps, Sleep, and Phone / Laptop / TV / Tablet hours per day.</p>
+        </div>
+        <div class="flow-card">
+          <span class="flow-num">02</span>
+          <h3 data-i18n="flow2Title">2. Last 1-Week Food Audit</h3>
+          <p data-i18n="flow2Desc">Type or speak your past 7 days of meals in English, Tamil, or Hindi (or mixed). Live scanner tags key habits.</p>
+        </div>
+        <div class="flow-card">
+          <span class="flow-num">03</span>
+          <h3 data-i18n="flow3Title">3. Hybrid Clinical Safety Triage</h3>
+          <p data-i18n="flow3Desc">Before suggesting any strict diet, deterministic health rules + AI evaluate if Doctor help is Not Needed, Optional, or Required.</p>
+        </div>
+        <div class="flow-card">
+          <span class="flow-num">04</span>
+          <h3 data-i18n="flow4Title">4. 1-Month Timetable & Exports</h3>
+          <p data-i18n="flow4Desc">Get a rotating 4-week × 7-day timetable with Meal Swapper, Charts, What-If Simulator, Eye Timer, PNG & PDF export.</p>
+        </div>
+      </div>
+
+      <h3 class="section-heading" data-i18n="featuresTitle">Key Features Included</h3>
+      <div class="bento-features">
+        <div class="feature-tile">
+          <span class="feature-icon">🌐</span>
+          <h3 data-i18n="feat1Title">3-Language Input & Output</h3>
+          <p data-i18n="feat1Desc">Use English, Tamil, or Hindi for the app and choose an independent report output language (e.g., enter in English, export in Tamil).</p>
+        </div>
+        <div class="feature-tile">
+          <span class="feature-icon">🧠</span>
+          <h3 data-i18n="feat2Title">Neuro-Screen Strain Index</h3>
+          <p data-i18n="feat2Desc">Measures how Phone, Laptop, TV, and Tablet hours impact sedentary risk and schedules 20-20-20 eye & hobby breaks.</p>
+        </div>
+        <div class="feature-tile">
+          <span class="feature-icon">🛡️</span>
+          <h3 data-i18n="feat3Title">Safe Baseline Guardrail</h3>
+          <p data-i18n="feat3Desc">When unhealthy markers or medical conditions exist, AI refuses extreme diets and provides gentle baseline habits pending doctor review.</p>
+        </div>
+        <div class="feature-tile">
+          <span class="feature-icon">🎛️</span>
+          <h3 data-i18n="feat4Title">Live What-If Simulator</h3>
+          <p data-i18n="feat4Desc">Test reducing phone hours or adding daily steps with instant wellness & calorie burn updates (zero extra API calls).</p>
+        </div>
+        <div class="feature-tile">
+          <span class="feature-icon">📄</span>
+          <h3 data-i18n="feat5Title">PNG & Full PDF Reports</h3>
+          <p data-i18n="feat5Desc">Download your 7-day weekly timetable as a high-res PNG, save the Doctor Consultation card, or print a clean multi-page PDF.</p>
+        </div>
+        <div class="feature-tile">
+          <span class="feature-icon">🔊</span>
+          <h3 data-i18n="feat6Title">Audio Read-Aloud & Eye Timer</h3>
+          <p data-i18n="feat6Desc">Listen to your Doctor Report in English, Tamil, or Hindi, and run the built-in 20-20-20 eye & water reminder countdown.</p>
+        </div>
+      </div>
+
+      <h3 class="section-heading" data-i18n="triageExplainTitle">Doctor Consultation Categories (Attached to Every Run)</h3>
+      <div class="triage-preview-grid">
+        <div class="triage-preview-card green">
+          <h4 data-i18n="triageGreenTitle">✅ Not Needed (Self-Guided)</h4>
+          <p data-i18n="triageGreenDesc">Healthy BMI, water, sleep, and activity. Safe to follow the full 4-week fitness diet independently.</p>
+        </div>
+        <div class="triage-preview-card amber">
+          <h4 data-i18n="triageAmberTitle">🟡 Optional (Guidance Helpful)</h4>
+          <p data-i18n="triageAmberDesc">Moderate risks like high screen strain, low water, or borderline BMI. Doctor/dietitian support can help.</p>
+        </div>
+        <div class="triage-preview-card red">
+          <h4 data-i18n="triageRedTitle">🔴 Consultation Needed (Safety Lock)</h4>
+          <p data-i18n="triageRedDesc">High-risk BMI or medical conditions detected. AI restricts strict dieting and outputs only safe baseline habits until cleared by a doctor.</p>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:8px">
+        <button type="button" id="bottomStartBtn" class="btn btn-primary" data-i18n="bottomCta">Start My Personalized Plan →</button>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- TAB 2: DIET & HEALTH PLANNER + RESULTS                    -->
+    <!-- ========================================================= -->
+    <section id="plannerTabView" class="hidden">
+      <!-- Wizard + Live Health Cockpit -->
+      <div id="wizardView" class="planner-layout">
+        <form id="healthForm" class="card" novalidate>
+          <div class="stepper">
+            <div class="step-pill active" data-goto-step="1">
+              <span class="step-num">1</span>
+              <span data-i18n="step1Pill">About You</span>
+            </div>
+            <div class="step-pill" data-goto-step="2">
+              <span class="step-num">2</span>
+              <span data-i18n="step2Pill">Routine & Screens</span>
+            </div>
+            <div class="step-pill" data-goto-step="3">
+              <span class="step-num">3</span>
+              <span data-i18n="step3Pill">7-Day Food & Check</span>
+            </div>
+          </div>
+
+          <div id="stepError" class="error-banner hidden"></div>
+
+          <!-- STEP 1 -->
+          <div id="wizardStep1" class="wizard-step">
+            <h2 class="step-heading" data-i18n="step1Heading">Tell us about yourself</h2>
+            <p class="step-sub" data-i18n="step1Sub">Enter your details below — no real name or email needed.</p>
+
+            <div class="field-grid-2">
+              <div class="field">
+                <label for="profileAlias" data-i18n="aliasLabel">Nickname (optional)</label>
+                <input id="profileAlias" type="text" value="" placeholder="Optional nickname" maxlength="40" />
+              </div>
+              <div class="field">
+                <label for="age" data-i18n="ageLabel">Age *</label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="age" data-step-delta="-1" aria-label="Decrease age">−</button>
+                  <input id="age" type="number" min="10" max="100" value="" placeholder="24" required />
+                  <button type="button" class="step-adj-btn" data-step-target="age" data-step-delta="1" aria-label="Increase age">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-grid-2">
+              <div class="field">
+                <label for="gender" data-i18n="genderLabel">Gender *</label>
+                <select id="gender" required>
+                  <option value="" disabled selected data-i18n="selectOption">Select...</option>
+                  <option value="male" data-i18n="male">Male</option>
+                  <option value="female" data-i18n="female">Female</option>
+                  <option value="other" data-i18n="other">Other</option>
+                </select>
+              </div>
+              <div class="field-grid-2" style="gap:10px">
+                <div class="field">
+                  <label for="weightKg" data-i18n="weightLabel">Weight (kg) *</label>
+                  <div class="num-stepper">
+                    <button type="button" class="step-adj-btn" data-step-target="weightKg" data-step-delta="-1" aria-label="Decrease weight">−</button>
+                    <input id="weightKg" type="number" min="25" max="280" step="0.5" value="" placeholder="68" required />
+                    <button type="button" class="step-adj-btn" data-step-target="weightKg" data-step-delta="1" aria-label="Increase weight">+</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="heightCm" data-i18n="heightLabel">Height (cm) *</label>
+                  <div class="num-stepper">
+                    <button type="button" class="step-adj-btn" data-step-target="heightCm" data-step-delta="-1" aria-label="Decrease height">−</button>
+                    <input id="heightCm" type="number" min="100" max="230" step="0.5" value="" placeholder="170" required />
+                    <button type="button" class="step-adj-btn" data-step-target="heightCm" data-step-delta="1" aria-label="Increase height">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label data-i18n="dietPrefLabel">Food Preference *</label>
+              <input type="hidden" id="dietPreference" value="" />
+              <div class="choice-cards" id="dietChoices">
+                <button type="button" class="choice-card" data-val="veg">🥗 <span data-i18n="veg">Vegetarian</span></button>
+                <button type="button" class="choice-card" data-val="non_veg">🍗 <span data-i18n="non_veg">Non-Veg</span></button>
+                <button type="button" class="choice-card" data-val="eggetarian">🥚 <span data-i18n="eggetarian">Eggetarian</span></button>
+                <button type="button" class="choice-card" data-val="vegan">🌱 <span data-i18n="vegan">Vegan</span></button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label data-i18n="goalLabel">What is your main goal? *</label>
+              <input type="hidden" id="goal" value="" />
+              <div class="choice-cards" id="goalChoices">
+                <button type="button" class="choice-card" data-val="fitness_balance">⚖️ <span data-i18n="fitness_balance">Stay Fit & Balanced</span></button>
+                <button type="button" class="choice-card" data-val="fat_loss">🔥 <span data-i18n="fat_loss">Healthy Fat Loss</span></button>
+                <button type="button" class="choice-card" data-val="muscle_tone">💪 <span data-i18n="muscle_tone">Build Strength</span></button>
+                <button type="button" class="choice-card" data-val="neuro_energy">🧠 <span data-i18n="neuro_energy">Better Focus & Energy</span></button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="hobby" data-i18n="hobbyLabel">Favorite Hobby * (we pair it with light movement)</label>
+              <div class="chips-wrap" id="hobbyChips">
+                <button type="button" class="chip-btn" data-hobby="Badminton">🏸 Badminton</button>
+                <button type="button" class="chip-btn" data-hobby="Music & Walking">🎧 Music & Walking</button>
+                <button type="button" class="chip-btn" data-hobby="Reading">📚 Reading</button>
+                <button type="button" class="chip-btn" data-hobby="Gardening">🌿 Gardening</button>
+                <button type="button" class="chip-btn" data-hobby="Cricket / Football">🏏 Sports</button>
+                <button type="button" class="chip-btn" data-hobby="Gaming">🎮 Gaming</button>
+              </div>
+              <input id="hobby" type="text" value="" data-i18n-placeholder="hobbyPlaceholder" required />
+            </div>
+
+            <div class="wizard-nav" style="justify-content:flex-end">
+              <button type="button" class="btn btn-primary" id="toStep2Btn" data-i18n="nextBtn">Next Step →</button>
+            </div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div id="wizardStep2" class="wizard-step hidden">
+            <h2 class="step-heading" data-i18n="step2Heading">Your daily routine & screen time</h2>
+            <p class="step-sub" data-i18n="step2Sub">Enter your daily water, steps, sleep, and screen usage hours (0 if unused).</p>
+
+            <div class="field-grid-2">
+              <div class="field">
+                <label for="waterLiters">💧 <span data-i18n="waterLabel">Water Drank (Liters/day) *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="waterLiters" data-step-delta="-0.25" aria-label="Decrease water">−</button>
+                  <input id="waterLiters" type="number" min="0" max="12" step="0.25" value="" placeholder="2.5" required />
+                  <button type="button" class="step-adj-btn" data-step-target="waterLiters" data-step-delta="0.25" aria-label="Increase water">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="stepsPerDay">👟 <span data-i18n="stepsLabel">Daily Steps *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="stepsPerDay" data-step-delta="-500" aria-label="Decrease steps">−</button>
+                  <input id="stepsPerDay" type="number" min="0" max="60000" step="500" value="" placeholder="6000" required />
+                  <button type="button" class="step-adj-btn" data-step-target="stepsPerDay" data-step-delta="500" aria-label="Increase steps">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="sleepHours">😴 <span data-i18n="sleepLabel">Sleep per Night (hrs) *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="sleepHours" data-step-delta="-0.5" aria-label="Decrease sleep">−</button>
+                  <input id="sleepHours" type="number" min="2" max="16" step="0.5" value="" placeholder="7.5" required />
+                  <button type="button" class="step-adj-btn" data-step-target="sleepHours" data-step-delta="0.5" aria-label="Increase sleep">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-grid-2" style="margin-top:6px">
+              <div class="field">
+                <label for="phoneHours">📱 <span data-i18n="phoneLabel">Phone (hrs/day) *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="phoneHours" data-step-delta="-0.5" aria-label="Decrease phone hours">−</button>
+                  <input id="phoneHours" class="screen-input" type="number" min="0" max="24" step="0.5" value="" placeholder="3.0" required />
+                  <button type="button" class="step-adj-btn" data-step-target="phoneHours" data-step-delta="0.5" aria-label="Increase phone hours">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="laptopHours">💻 <span data-i18n="laptopLabel">Laptop (hrs/day) *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="laptopHours" data-step-delta="-0.5" aria-label="Decrease laptop hours">−</button>
+                  <input id="laptopHours" class="screen-input" type="number" min="0" max="24" step="0.5" value="" placeholder="4.0" required />
+                  <button type="button" class="step-adj-btn" data-step-target="laptopHours" data-step-delta="0.5" aria-label="Increase laptop hours">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="tvHours">📺 <span data-i18n="tvLabel">TV (hrs/day) *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="tvHours" data-step-delta="-0.5" aria-label="Decrease TV hours">−</button>
+                  <input id="tvHours" class="screen-input" type="number" min="0" max="24" step="0.5" value="" placeholder="1.0" required />
+                  <button type="button" class="step-adj-btn" data-step-target="tvHours" data-step-delta="0.5" aria-label="Increase TV hours">+</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="tabletHours">📲 <span data-i18n="tabletLabel">Tablet (hrs/day) *</span></label>
+                <div class="num-stepper">
+                  <button type="button" class="step-adj-btn" data-step-target="tabletHours" data-step-delta="-0.5" aria-label="Decrease tablet hours">−</button>
+                  <input id="tabletHours" class="screen-input" type="number" min="0" max="24" step="0.5" value="" placeholder="0" required />
+                  <button type="button" class="step-adj-btn" data-step-target="tabletHours" data-step-delta="0.5" aria-label="Increase tablet hours">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="wizard-nav">
+              <button type="button" class="btn" id="backTo1Btn" data-i18n="backBtn">← Back</button>
+              <button type="button" class="btn btn-primary" id="toStep3Btn" data-i18n="nextBtn">Next Step →</button>
+            </div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div id="wizardStep3" class="wizard-step hidden">
+            <h2 class="step-heading" data-i18n="step3Heading">What did you eat in the last 7 days?</h2>
+            <p class="step-sub" data-i18n="step3Sub">Type your past 1-week meals, tap quick food chips, or speak in English, Tamil, or Hindi.</p>
+
+            <div class="field">
+              <label data-i18n="quickFoodTitle">Quick-tap foods you ate this week:</label>
+              <div class="chips-wrap" id="foodQuickChips">
+                <button type="button" class="chip-btn" data-food="Morning: Idli & Sambar">+ Idli / Sambar</button>
+                <button type="button" class="chip-btn" data-food="Dosa & Chutney">+ Dosa</button>
+                <button type="button" class="chip-btn" data-food="Lunch: Rice, Dal & Vegetables">+ Rice & Dal</button>
+                <button type="button" class="chip-btn" data-food="Dinner: 2 Chapati & Curry">+ Chapati</button>
+                <button type="button" class="chip-btn" data-food="Tea/Coffee 2 times daily">+ Tea / Coffee</button>
+                <button type="button" class="chip-btn" data-food="Evening biscuits or fried snacks">+ Snacks / Biscuits</button>
+                <button type="button" class="chip-btn" data-food="Weekend Biryani or Fast food">+ Biryani / Fast Food</button>
+                <button type="button" class="chip-btn" data-food="Fresh fruits and curd">+ Fruits & Curd</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+                <label for="weeklyFoodHabits" data-i18n="foodSection" style="margin:0">Your 1-Week Food Summary *</label>
+                <button type="button" id="voiceBtn" class="chip-btn">🎙️ <span id="voiceBtnText" data-i18n="voiceBtn">Speak</span></button>
+              </div>
+              <textarea id="weeklyFoodHabits" rows="4" data-i18n-placeholder="foodPlaceholder" required></textarea>
+            </div>
+
+            <div class="field" style="margin-top:10px">
+              <label data-i18n="medicalSection">Any existing health conditions? (For mandatory doctor safety check)</label>
+              <div class="checks-grid">
+                <label class="check-pill"><input type="checkbox" name="medCond" value="Type 2 Diabetes" /><span data-i18n="condDiabetes">Diabetes / Sugar</span></label>
+                <label class="check-pill"><input type="checkbox" name="medCond" value="High Blood Pressure" /><span data-i18n="condBP">High Blood Pressure</span></label>
+                <label class="check-pill"><input type="checkbox" name="medCond" value="Thyroid / PCOS" /><span data-i18n="condThyroid">Thyroid / PCOS</span></label>
+                <label class="check-pill"><input type="checkbox" name="medCond" value="Chest Pain / Dizziness" /><span data-i18n="condHeart">Chest Pain / Dizziness</span></label>
+                <label class="check-pill"><input type="checkbox" name="medCond" value="Severe Chronic Fatigue" /><span data-i18n="condFatigue">Severe Fatigue</span></label>
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:10px">
+              <label for="customHealthIssues" data-i18n="customHealthLabel">Other health issues on your own (optional)</label>
+              <input id="customHealthIssues" type="text" value="" data-i18n-placeholder="customHealthPlaceholder" maxlength="250" />
+            </div>
+
+            <div class="wizard-nav">
+              <button type="button" class="btn" id="backTo2Btn" data-i18n="backBtn">← Back</button>
+              <button type="submit" id="submitBtn" class="btn btn-primary" data-i18n="generateBtn">Create My 1-Month Plan ✨</button>
+            </div>
+            <p class="muted-text" style="margin:10px 0 0;font-size:0.78rem" data-i18n="privacyNote">
+              Privacy-first: Avoid entering real names or phone numbers.
+            </p>
+          </div>
+        </form>
+
+        <!-- Right Column: Live Health Cockpit -->
+        <aside class="card cockpit-card">
+          <h3 style="margin:0 0 2px" data-i18n="cockpitTitle">Live Health Preview</h3>
+          <p class="muted-text" style="margin:0 0 14px" data-i18n="cockpitSub">Updates in real time as you enter your details.</p>
+
+          <div class="cockpit-block">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span class="metric-label" data-i18n="liveBmiLabel">Live BMI Spectrum</span>
+              <strong id="liveBmiValue">—</strong>
+            </div>
+            <div class="bmi-spectrum">
+              <div id="bmiMarker" class="bmi-marker" style="left:40%"></div>
+            </div>
+            <div class="bmi-scale-labels">
+              <span>&lt;18.5</span>
+              <span>18.5–24.9</span>
+              <span>25–29.9</span>
+              <span>30+</span>
+            </div>
+          </div>
+
+          <div class="cockpit-block">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span class="metric-label" data-i18n="liveScreenLabel">Total Daily Screen Time</span>
+              <strong id="totalScreenBadge">—</strong>
+            </div>
+            <div id="liveScreenStack" class="screen-stack-bar"></div>
+          </div>
+
+          <div class="cockpit-block">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span class="metric-label" data-i18n="liveWaterEstLabel">Estimated Water Goal</span>
+              <strong id="liveWaterGoal">—</strong>
+            </div>
+          </div>
+
+          <div class="cockpit-block" style="margin-bottom:0">
+            <span class="metric-label" data-i18n="liveFoodTagsLabel">Live Food Pattern Check</span>
+            <div id="liveFoodTags" class="tag-pills">
+              <span class="muted-text">—</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- RESULTS DASHBOARD -->
+      <main id="resultsArea" class="results-stack hidden">
+        <div class="result-topbar">
+          <div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px">
+              <button type="button" id="editInputsBtn" class="chip-btn no-print" data-i18n="editInputsBtn">← Edit Inputs / New Plan</button>
+              <span id="sourceBadge" class="source-badge">Gemini AI</span>
+            </div>
+            <h2 id="planTitleHeading" style="margin:4px 0 0;font-size:1.22rem"></h2>
+            <div id="fallbackHint" class="muted-text"></div>
+          </div>
+
+          <div class="export-actions no-print">
+            <button type="button" id="listenReportBtn" class="btn" data-i18n="listenBtn">🔊 Listen Report</button>
+            <button type="button" id="downloadTimetablePng" class="btn">🖼️ <span data-i18n="downloadPngBtn">Save Timetable PNG</span></button>
+            <button type="button" id="downloadDoctorPng" class="btn">🩺 <span data-i18n="downloadDocPngBtn">Save Doctor PNG</span></button>
+            <button type="button" id="downloadPdfBtn" class="btn btn-primary">📄 <span data-i18n="downloadPdfBtn">Save Full PDF</span></button>
+          </div>
+        </div>
+
+        <!-- Bento Metrics with SVG Rings -->
+        <section class="bento-metrics" id="metricsGrid"></section>
+
+        <!-- Mandatory Doctor Consultation Report -->
+        <section id="doctorCard" class="doctor-card">
+          <div class="doctor-head">
+            <div>
+              <div class="muted-text" data-i18n="doctorCardTitle">Mandatory Doctor Consultation Report</div>
+              <h2 id="doctorCategoryTitle" style="margin:2px 0 0;font-size:1.15rem"></h2>
+            </div>
+            <span id="doctorBadge" class="triage-pill"></span>
+          </div>
+          <p id="doctorSummary" style="margin:6px 0"></p>
+          <p id="doctorGuidance" style="margin:6px 0;font-weight:600"></p>
+          <div class="muted-text">
+            <strong data-i18n="doctorSpecialistLabel">Who to consult</strong>:
+            <span id="doctorSpecialist"></span>
+          </div>
+
+          <div class="doctor-cols">
+            <div class="doctor-box">
+              <h4 data-i18n="doctorReasonsTitle">Why this recommendation</h4>
+              <ul id="doctorReasonsList"></ul>
+            </div>
+            <div class="doctor-box">
+              <h4 data-i18n="doctorQuestionsTitle">Questions to ask a doctor</h4>
+              <ul id="doctorQuestionsList"></ul>
+            </div>
+            <div class="doctor-box">
+              <h4 data-i18n="doctorChecksTitle">Helpful health checks</h4>
+              <ul id="doctorChecksList"></ul>
+            </div>
+          </div>
+          <p id="doctorDisclaimer" class="muted-text" style="margin:10px 0 0;font-size:0.78rem"></p>
+        </section>
+
+        <!-- Dashboard Sub-Tabs -->
+        <div class="tabs-bar no-print">
+          <button type="button" class="tab-btn active" data-tab="timetablePanel" data-i18n="tabTimetable">📅 1-Month Timetable</button>
+          <button type="button" class="tab-btn" data-tab="insightsPanel" data-i18n="tabInsights">📊 Charts & Habits</button>
+          <button type="button" class="tab-btn" data-tab="simulatorPanel" data-i18n="tabSimulator">🎛️ What-If Simulator</button>
+        </div>
+
+        <!-- Sub-Tab 1: 7-Day Timetable + Meal Swapper -->
+        <section id="timetablePanel" class="card tab-panel">
+          <div id="weekTabs" class="week-tabs no-print"></div>
+          <div id="timetableContent"></div>
+        </section>
+
+        <!-- Print-Only Full 4-Week x 7-Day Timetable -->
+        <section id="printAllWeeksSection" class="print-only"></section>
+
+        <!-- Sub-Tab 2: Charts & Audit -->
+        <section id="insightsPanel" class="card tab-panel hidden">
+          <p id="execSummary" style="margin-top:0"></p>
+          <div class="charts-grid">
+            <div class="mini-panel">
+              <h3 style="margin:0 0 10px;font-size:0.98rem" data-i18n="screenBreakdownTitle">Where Your Screen Hours Go</h3>
+              <div id="screenChartBox"></div>
+            </div>
+            <div class="mini-panel">
+              <h3 style="margin:0 0 10px;font-size:0.98rem" data-i18n="habitAuditTitle">Current Habits vs. 1-Month Target</h3>
+              <div id="habitChartBox"></div>
+            </div>
+          </div>
+          <div class="doctor-cols" style="margin-top:14px">
+            <div class="doctor-box">
+              <h4 data-i18n="neuroStrategyTitle">Eye & Brain Protection Tips</h4>
+              <ul id="neuroStrategyList"></ul>
+            </div>
+            <div class="doctor-box">
+              <h4 data-i18n="hobbySynergyTitle">How Your Hobby Helps</h4>
+              <p id="hobbySynergyText" style="margin:0;font-size:0.88rem"></p>
+              <ul id="pastWeekAuditList" style="margin-top:8px"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sub-Tab 3: What-If Simulator -->
+        <section id="simulatorPanel" class="card tab-panel hidden no-print">
+          <h3 style="margin:0 0 12px" data-i18n="simTitle">Try Small Habit Changes (Live Preview)</h3>
+          <div class="sim-grid">
+            <div class="slider-card">
+              <div class="slider-top"><span data-i18n="simReducePhone">Cut Phone Time</span><strong><span id="simPhoneVal">0.5</span>h</strong></div>
+              <input id="simPhone" type="range" min="0" max="5" step="0.5" value="0.5" />
+            </div>
+            <div class="slider-card">
+              <div class="slider-top"><span data-i18n="simReduceLaptop">Cut Laptop/TV</span><strong><span id="simLaptopVal">0.5</span>h</strong></div>
+              <input id="simLaptop" type="range" min="0" max="6" step="0.5" value="0.5" />
+            </div>
+            <div class="slider-card">
+              <div class="slider-top"><span data-i18n="simAddSteps">Add Daily Steps</span><strong><span id="simStepsVal">2000</span></strong></div>
+              <input id="simSteps" type="range" min="0" max="8000" step="500" value="2000" />
+            </div>
+            <div class="slider-card">
+              <div class="slider-top"><span data-i18n="simAddWater">Add Water</span><strong><span id="simWaterVal">0.5</span>L</strong></div>
+              <input id="simWater" type="range" min="0" max="2.5" step="0.25" value="0.5" />
+            </div>
+          </div>
+          <div class="bento-metrics" id="simResultsGrid"></div>
+        </section>
+      </main>
+    </section>
+  </div>
+
+  <!-- Live Analyzing Overlay -->
+  <div id="analyzingOverlay" class="analyzing-overlay hidden no-print" role="status" aria-live="polite">
+    <div class="analyzing-box">
+      <div class="pulse-ring"></div>
+      <h3 style="margin:0 0 6px" data-i18n="analyzingTitle">Analyzing Your Health & Food Habits...</h3>
+      <p class="muted-text" style="margin:0" data-i18n="analyzingSub">
+        Please wait while we build your personalized 1-month timetable and doctor report.
+      </p>
+      <div id="analyzingStageText" class="analyzing-steps">Checking body & screen metrics...</div>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

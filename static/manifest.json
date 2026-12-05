@@ -1,0 +1,17 @@
+{
+  "name": "Neuro Diet - Health",
+  "short_name": "NeuroDiet",
+  "description": "Multilingual AI 1-Month Diet Planner, Screen-Habit Analyzer & Doctor Triage",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
