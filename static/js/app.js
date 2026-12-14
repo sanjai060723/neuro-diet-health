@@ -20,6 +20,24 @@ const MEAL_SWAP_BANK = {
     ["भुना मखाना + ग्रीन टी", "अंकुरित चाट + छाछ", "1 अमरूद + भुनी मूंगफली"],
     ["मूंग दाल सूप + 2 फुल्का", "2 बेसन चीला + हरी चटनी", "वेज दलिया खिचड़ी + दही"],
   ],
+  ml: [
+    ["3 ഇഡ്ഡലി + സാമ്പാർ", "2 റാഗി ദോശ + പുതിന ചട്ണി", "ഓട്സ് ഉപ്പുമാവ് + തൈര്"],
+    ["2 ചപ്പാത്തി + പരിപ്പ് + പച്ചക്കറി", "1 കപ്പ് മട്ട അരി + കടല + തൈര്", "മില്ലറ്റ് കിച്ചടി + പച്ചടി"],
+    ["വറുത്ത മഖാന + ഗ്രീൻ ടീ", "മുളപ്പിച്ച ചെറുപയർ ചാട്ട് + മോര്", "1 പേരയ്ക്ക + വറുത്ത നിലക്കടല"],
+    ["ചെറുപയർ സൂപ്പ് + 2 ചപ്പാത്തി", "2 ബേസൻ ചില്ല + പുതിന ചട്ണി", "ഗോതമ്പ് കഞ്ഞി + തൈര്"],
+  ],
+  te: [
+    ["3 ఇడ్లీ + సాంబార్", "2 రాగి దోసె + పుదీనా చట్నీ", "ఓట్స్ ఉప్మా + పెరుగు"],
+    ["2 పుల్కా + పప్పు + కూర + సలాడ్", "1 కప్పు బ్రౌన్ రైస్ + రాజ్మా + పెరుగు", "మిల్లెట్ కిచిడీ + రైతా"],
+    ["వేయించిన మఖానా + గ్రీన్ టీ", "మొలకల చాట్ + మజ్జిగ", "1 జామపండు + వేరుశెనగ"],
+    ["పెసరపప్పు సూప్ + 2 పుల్కా", "2 శనగపిండి చిల్లా + చట్నీ", "గోధుమ రవ్వ కిచిడీ + పెరుగు"],
+  ],
+  kn: [
+    ["3 ಇಡ್ಲಿ + ಸಾಂಬಾರ್", "2 ರಾಗಿ ದೋಸೆ + ಪುದೀನಾ ಚಟ್ನಿ", "ಓಟ್ಸ್ ಉಪ್ಪಿಟ್ಟು + ಮೊಸರು"],
+    ["2 ಪುಲ್ಕ + ಬೇಳೆ + ಪಲ್ಯ + ಸಲಾಡ್", "1 ಕಪ್ ಬ್ರೌನ್ ರೈಸ್ + ರಾಜ್ಮಾ + ಮೊಸರು", "ಸಿರಿಧಾನ್ಯ ಕಿಚಡಿ + ರೈತಾ"],
+    ["ಹುರಿದ ಮಖಾನಾ + ಗ್ರೀನ್ ಟೀ", "ಮೊಳಕೆ ಕಾಳು ಚಾಟ್ + ಮಜ್ಜಿಗೆ", "1 ಸೀಬೆಹಣ್ಣು + ಕಡಲೆಕಾಯಿ"],
+    ["ಹೆಸರುಬೇಳೆ ಸೂಪ್ + 2 ಪುಲ್ಕ", "2 ಕಡಲೆಹಿಟ್ಟಿನ ಚಿಲ್ಲಾ + ಚಟ್ನಿ", "ಗೋಧಿ ನುಚ್ಚು ಕಿಚಡಿ + ಮೊಸರು"],
+  ],
 };
 
 const state = {
@@ -772,6 +790,60 @@ const SPEECH_LABELS = {
     grocery: "साप्ताहिक किराना सूची",
     noVoice: "इस ब्राउज़र में हिंदी आवाज़ (Hindi TTS voice) उपलब्ध नहीं है। हिंदी आवाज़ के लिए Windows Speech सेटिंग्स में Hindi voice इंस्टॉल करें या Microsoft Edge का उपयोग करें।",
   },
+  ml: {
+    wellness: "ആരോഗ്യ സ്കോർ",
+    strain: "സ്ക്രീൻ സ്ട്രെയിൻ സ്കോർ",
+    bmi: "ബോഡി മാസ് ഇൻഡക്സ്",
+    caloriesWater: "ദൈനംദിന കലോറിയും വെള്ളവും",
+    doctorReport: "നിർബന്ധിത ഡോക്ടർ കൺസൾട്ടേഷൻ റിപ്പോർട്ട്",
+    specialist: "ആരെ സമീപിക്കണം",
+    reasons: "ഈ നിർദ്ദേശത്തിന്റെ കാരണങ്ങൾ",
+    questions: "ഡോക്ടറോട് ചോദിക്കേണ്ട ചോദ്യങ്ങൾ",
+    checks: "സഹായകരമായ ആരോഗ്യ പരിശോധനകൾ",
+    audit: "കഴിഞ്ഞ ആഴ്ചയിലെ ഭക്ഷണ അവലോകനം",
+    strategy: "കണ്ണിനും തലച്ചോറിനും സംരക്ഷണ ടിപ്പുകൾ",
+    hobby: "നിങ്ങളുടെ ഹോബി എങ്ങനെ സഹായിക്കുന്നു",
+    timetable: "1-മാസത്തെ ടൈംടേബിൾ",
+    activeWeek: "തിരഞ്ഞെടുത്ത ആഴ്ചയിലെ ഭക്ഷണക്രമം",
+    grocery: "ആഴ്ചയിലെ പലചരക്ക് പട്ടിക",
+    noVoice: "ഈ ബ്രൗസറിൽ മലയാളം ശബ്ദം (Malayalam TTS voice) ലഭ്യമല്ല. Windows Speech സെറ്റിംഗ്സിൽ Malayalam voice ഇൻസ്റ്റാൾ ചെയ്യുക അല്ലെങ്കിൽ Microsoft Edge ഉപയോഗിക്കുക.",
+  },
+  te: {
+    wellness: "వెల్నెస్ స్కోర్",
+    strain: "స్క్రీన్ ఒత్తిడి స్కోర్",
+    bmi: "బాడీ మాస్ ఇండెక్స్",
+    caloriesWater: "రోజువారీ కేలరీలు మరియు నీటి లక్ష్యం",
+    doctorReport: "తప్పనిసరి డాక్టర్ సంప్రదింపు నివేదిక",
+    specialist: "ఎవరిని సంప్రదించాలి",
+    reasons: "ఈ సిఫార్సు కారణాలు",
+    questions: "డాక్టర్‌ను అడగవలసిన ప్రశ్నలు",
+    checks: "ఉపయోగకరమైన ఆరోగ్య పరీక్షలు",
+    audit: "గత వారం ఆహార సమీక్ష",
+    strategy: "కంటి మరియు మెదడు రక్షణ చిట్కాలు",
+    hobby: "మీ హాబీ ఎలా సహాయపడుతుంది",
+    timetable: "1-నెల టైమ్‌టేబుల్",
+    activeWeek: "ఎంచుకున్న వారం భోజన వివరాలు",
+    grocery: "వారపు కిరాణా జాబితా",
+    noVoice: "ఈ బ్రౌజర్‌లో తెలుగు వాయిస్ (Telugu TTS voice) అందుబాటులో లేదు. Windows Speech సెట్టింగ్స్‌లో Telugu voice ఇన్‌స్టాల్ చేయండి లేదా Microsoft Edge వాడండి.",
+  },
+  kn: {
+    wellness: "ಆರೋಗ್ಯ ಸ್ಕೋರ್",
+    strain: "ಸ್ಕ್ರೀನ್ ಒತ್ತಡ ಸ್ಕೋರ್",
+    bmi: "ಬಾಡಿ ಮಾಸ್ ಇಂಡೆಕ್ಸ್",
+    caloriesWater: "ದೈನಂದಿನ ಕ್ಯಾಲೋರಿ ಮತ್ತು ನೀರಿನ ಗುರಿ",
+    doctorReport: "ಕಡ್ಡಾಯ ವೈದ್ಯರ ಸಮಾಲೋಚನೆ ವರದಿ",
+    specialist: "ಯಾರನ್ನು ಸಂಪರ್ಕಿಸಬೇಕು",
+    reasons: "ಈ ಶಿಫಾರಸಿನ ಕಾರಣಗಳು",
+    questions: "ವೈದ್ಯರನ್ನು ಕೇಳಬೇಕಾದ ಪ್ರಶ್ನೆಗಳು",
+    checks: "ಉಪಯುಕ್ತ ಆರೋಗ್ಯ ತಪಾಸಣೆಗಳು",
+    audit: "ಕಳೆದ ವಾರದ ಆಹಾರ ವಿಮರ್ಶೆ",
+    strategy: "ಕಣ್ಣು ಮತ್ತು ಮೆದುಳಿನ ರಕ್ಷಣಾ ಸಲಹೆಗಳು",
+    hobby: "ನಿಮ್ಮ ಹವ್ಯಾಸ ಹೇಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    timetable: "1-ತಿಂಗಳ ವೇಳಾಪಟ್ಟಿ",
+    activeWeek: "ಆಯ್ಕೆಮಾಡಿದ ವಾರದ ಆಹಾರ ವಿವರಗಳು",
+    grocery: "ವಾರದ ದಿನಸಿ ಪಟ್ಟಿ",
+    noVoice: "ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಕನ್ನಡ ಧ್ವನಿ (Kannada TTS voice) ಲಭ್ಯವಿಲ್ಲ. Windows Speech ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Kannada voice ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ ಅಥವಾ Microsoft Edge ಬಳಸಿ.",
+  },
 };
 
 let speechCancelled = false;
@@ -822,7 +894,7 @@ function splitSpeechChunks(text, maxLen = 190) {
 function pickVoiceForLanguage(langCode) {
   if (!("speechSynthesis" in window)) return null;
   const voices = window.speechSynthesis.getVoices() || [];
-  const bcpMap = { en: "en-IN", ta: "ta-IN", hi: "hi-IN" };
+  const bcpMap = { en: "en-IN", ta: "ta-IN", hi: "hi-IN", ml: "ml-IN", te: "te-IN", kn: "kn-IN" };
   const exact = (bcpMap[langCode] || "en-IN").toLowerCase();
   const prefix = langCode.toLowerCase();
 
@@ -901,7 +973,7 @@ function setupAudioReader() {
     }
 
     const outLang = state.lastResponse.output_language || "en";
-    const langMap = { en: "en-IN", ta: "ta-IN", hi: "hi-IN" };
+    const langMap = { en: "en-IN", ta: "ta-IN", hi: "hi-IN", ml: "ml-IN", te: "te-IN", kn: "kn-IN" };
     const bcpLang = langMap[outLang] || "en-IN";
     const matchedVoice = pickVoiceForLanguage(outLang);
 
@@ -1171,7 +1243,7 @@ function setupVoiceInput() {
       return;
     }
     const recognition = new SpeechRec();
-    const langMap = { en: "en-IN", ta: "ta-IN", hi: "hi-IN" };
+    const langMap = { en: "en-IN", ta: "ta-IN", hi: "hi-IN", ml: "ml-IN", te: "te-IN", kn: "kn-IN" };
     recognition.lang = langMap[state.uiLang] || "en-IN";
     recognition.interimResults = false;
     recognition.maxAlternatives = 1;

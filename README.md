@@ -1,12 +1,12 @@
 # Neuro Diet - Health
 
-Zero-cost, multilingual (**English, Tamil `தமிழ்`, Hindi `हिन्दी`**) AI 1-month diet planner, digital screen-habit analyzer, and mandatory doctor-consultation triage web app (PWA).
+Zero-cost, multilingual (**English, Tamil `தமிழ்`, Hindi `हिन्दी`, Malayalam `മലയാളം`, Telugu `తెలుగు`, Kannada `ಕನ್ನಡ`**) AI 1-month diet planner, digital screen-habit analyzer, and mandatory doctor-consultation triage web app (PWA).
 
 ## Key Features
 - **Full Health & Screen-Habit Intake**: Age, gender, weight, height, hobby, water intake, steps walked, sleep, diet preference, medical conditions, **Phone / Laptop / TV / Tablet** daily hours, and **last 1 week food habits**.
-- **3-Language Input & Independent Output**:
-  - Switch the UI/Input language (`English`, `தமிழ்`, `हिन्दी`) and optionally choose a **different Report Output Language** (e.g., enter habits in English/Tanglish and export the diet timetable & doctor report in Tamil or Hindi).
-  - Built-in **Web Speech Voice Input** (`en-IN`, `ta-IN`, `hi-IN`).
+- **6-Language Input & Independent Output**:
+  - Switch the UI/Input language (`English`, `தமிழ்`, `हिन्दी`, `മലയാളം`, `తెలుగు`, `ಕನ್ನಡ`) and optionally choose a **different Report Output Language** (e.g., enter habits in English and export the diet timetable & doctor report in Tamil, Hindi, Malayalam, Telugu, or Kannada).
+  - Built-in **Web Speech Voice Input & Full-Report Audio Read-Aloud** (`en-IN`, `ta-IN`, `hi-IN`, `ml-IN`, `te-IN`, `kn-IN`).
 - **Free-Tier Gemini AI + Smart Offline Fallback**:
   - Uses Google AI Studio free-tier models (`gemini-4-hydrogen`, `gemini-3.8-flash`, `gemini-3.6-flash`, `gemini-3.5-flash-lite`) with strict JSON schema output.
   - Automatically falls back to a multilingual deterministic engine if no API key is set or rate limits occur.

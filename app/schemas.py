@@ -4,7 +4,7 @@ from typing import Literal, Optional
 from pydantic import BaseModel, Field, field_validator
 
 
-LanguageCode = Literal["en", "ta", "hi"]
+LanguageCode = Literal["en", "ta", "hi", "ml", "te", "kn"]
 GenderType = Literal["male", "female", "other"]
 DietPreference = Literal["veg", "non_veg", "eggetarian", "vegan"]
 GoalType = Literal["fat_loss", "fitness_balance", "muscle_tone", "neuro_energy"]

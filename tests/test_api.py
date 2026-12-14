@@ -32,7 +32,7 @@ def test_static_and_health_endpoints():
 
     health = health_check()
     assert health["status"] == "ok"
-    assert set(health["supported_languages"]) == {"en", "ta", "hi"}
+    assert set(health["supported_languages"]) == {"en", "ta", "hi", "ml", "te", "kn"}
     assert health["free_tier_models"][0] == "gemini-3.5-flash-lite"
 
     openapi = app.openapi()
@@ -114,7 +114,14 @@ def test_analyze_multilingual_fallback_all_three_languages(monkeypatch):
         "input_language": "en",
     }
 
-    for lang, expected_marker in [("en", "Week 1"), ("ta", "வாரம் 1"), ("hi", "सप्ताह 1")]:
+    for lang, expected_marker in [
+        ("en", "Week 1"),
+        ("ta", "வாரம் 1"),
+        ("hi", "सप्ताह 1"),
+        ("ml", "ആഴ്ച 1"),
+        ("te", "వారం 1"),
+        ("kn", "ವಾರ 1"),
+    ]:
         payload = HealthInput.model_validate({**base_payload, "output_language": lang})
         data = analyze_health(payload)
         assert data.generation_source == "offline_smart_fallback"

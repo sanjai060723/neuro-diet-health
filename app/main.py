@@ -36,7 +36,7 @@ _load_dotenv(BASE_DIR / ".env")
 
 app = FastAPI(
     title="Neuro Diet - Health API",
-    description="Zero-cost multilingual (English, Tamil, Hindi) AI diet & doctor-triage platform.",
+    description="Zero-cost multilingual (English, Tamil, Hindi, Malayalam, Telugu, Kannada) AI diet & doctor-triage platform.",
     version="1.0.0",
 )
 
@@ -74,7 +74,7 @@ def health_check() -> dict:
         "server_gemini_key_configured": has_server_key,
         "default_model": os.getenv("GEMINI_MODEL", FREE_TIER_MODEL_CHAIN[0]),
         "free_tier_models": FREE_TIER_MODEL_CHAIN,
-        "supported_languages": ["en", "ta", "hi"],
+        "supported_languages": ["en", "ta", "hi", "ml", "te", "kn"],
     }
 
 

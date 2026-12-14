@@ -1,4 +1,4 @@
-const CACHE_NAME = "neuro-diet-v13";
+const CACHE_NAME = "neuro-diet-v14";
 const ASSETS = [
   "/",
   "/static/css/styles.css",
