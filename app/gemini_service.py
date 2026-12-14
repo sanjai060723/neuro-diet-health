@@ -1334,7 +1334,7 @@ def generate_health_analysis(data: HealthInput) -> AnalysisResponse:
             generated_at=timestamp,
             generation_source="offline_smart_fallback",
             model_used="deterministic-multilingual-engine",
-            fallback_reason=f"Fast fallback active ({last_error[:140]})",
+            fallback_reason="Fast fallback active",
             input_language=data.input_language,
             output_language=data.output_language,
             profile_alias=data.profile_alias,
